@@ -2080,5 +2080,138 @@
     "redFlags": [
       "Over cap"
     ]
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay GMT 79830RB 2021 B&P (#104)",
+    "ref": "79830RB",
+    "ask": 66.0,
+    "buy": 2700,
+    "sell": null,
+    "source": "eBay (mined)",
+    "url": "https://www.ebay.com/itm/257876552596",
+    "found": "2026-11-29",
+    "kind": "auction",
+    "tier": "stretch",
+    "why": "Auction at $66 as of Nov 28 mine, title says 2021 B&P, seller 99.6% (1,513), US. Ends Dec 5 ~11:31 AM CT; logged to watch the final price against the $2,700 cap.",
+    "redFlags": [
+      "Bid will rise",
+      "Photos/condition not checked yet"
+    ],
+    "image_url": "https://i.ebayimg.com/images/g/06IAAeSwauVrCw~m/s-l225.jpg"
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay GMT 79830RB 2025 B&P (#99)",
+    "ref": "79830RB",
+    "ask": 66.0,
+    "buy": 2700,
+    "sell": null,
+    "source": "eBay (mined)",
+    "url": "https://www.ebay.com/itm/257876552642",
+    "found": "2026-11-29",
+    "kind": "auction",
+    "tier": "stretch",
+    "why": "Same seller (99.6%, 1,513) as #104, title says 2025 B&P, at $66. Ends Dec 5 ~11:31 AM CT; watch the final price vs the $2,700 cap.",
+    "redFlags": [
+      "Bid will rise",
+      "Photos/condition not checked yet"
+    ],
+    "image_url": "https://i.ebayimg.com/images/g/cU8AAeSwHC1rCw~o/s-l225.jpg"
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay 41 79540 blue, 3 bracelets",
+    "ref": "79540",
+    "ask": 1900.0,
+    "buy": null,
+    "sell": null,
+    "source": "eBay (mined)",
+    "url": "https://www.ebay.com/itm/237177977856",
+    "found": "2026-11-29",
+    "kind": "pass",
+    "tier": "off-list",
+    "why": "$1,900 BIN, free shipping, Atlanta seller 100% (1,221). No 79540 sold comps on file, so no cap or BCV; not a buy until comps are pulled.",
+    "redFlags": [
+      "No 79540 sold comps: needs BCV",
+      "Box/papers not stated"
+    ],
+    "image_url": "https://i.ebayimg.com/images/g/aqAAAeSwZsdq9PtG/s-l225.jpg"
+  },
+  {
+    "brand": "Omega",
+    "model": "Seamaster De Ville 1960s automatic blue/gray dial w/ box",
+    "ref": "De Ville vintage",
+    "compRef": "166.020",
+    "ask": 599.95,
+    "buy": 600,
+    "sell": null,
+    "source": "eBay (mined)",
+    "url": "https://www.ebay.com/itm/840173305938",
+    "found": "2026-11-29",
+    "kind": "pass",
+    "why": "$599.95 BIN, Clermont seller 100% (209). Right at the $600 cap while running 166.020 auction comps cluster $351-$560, so no margin.",
+    "redFlags": [
+      "At cap, no margin",
+      "Dial originality not verified"
+    ],
+    "image_url": "https://i.ebayimg.com/images/g/sjAAAeSwjwxrCvCk/s-l225.jpg"
+  },
+  {
+    "brand": "Seiko",
+    "model": "SKX007 NH36 swap (r/watchexchange)",
+    "ref": "SKX007",
+    "ask": 275,
+    "buy": 220,
+    "sell": null,
+    "source": "Reddit r/watchexchange",
+    "url": "https://www.reddit.com/r/Watchexchange/comments/1y85aov/",
+    "found": "2026-11-29",
+    "kind": "pass",
+    "tier": "core",
+    "why": "$275 OBO, over the $220 cap.",
+    "redFlags": [
+      "Non-original NH36 movement",
+      "Faded bezel",
+      "Over cap"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay 58 (Facebook Marketplace, Hendersonville)",
+    "ref": "79030N",
+    "ask": 3300,
+    "buy": 2650,
+    "sell": null,
+    "source": "Facebook Marketplace",
+    "url": "https://www.facebook.com/marketplace/item/1152315824186801/",
+    "found": "2026-11-29",
+    "kind": "pass",
+    "tier": "stretch",
+    "why": "$3,300 local ask, 25% over the $2,650 cap.",
+    "redFlags": [
+      "Over cap",
+      "Box/papers not confirmed"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Seiko",
+    "model": "SKX007J1 full set unworn (Chrono24)",
+    "ref": "SKX007",
+    "ask": 740,
+    "buy": 220,
+    "sell": null,
+    "source": "Chrono24",
+    "url": "https://www.chrono24.com/seiko/skx007j1--id50141877.htm",
+    "found": "2026-11-29",
+    "kind": "pass",
+    "tier": "core",
+    "why": "Lowest US Chrono24 SKX007 ask at $740, far over the $220 cap.",
+    "redFlags": [
+      "Over cap"
+    ],
+    "image_url": ""
   }
 ]
