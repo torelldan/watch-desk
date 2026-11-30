@@ -918,6 +918,13 @@
       "source": "Grailzee sold",
       "title": "Tudor 79830RB 2024, no reserve (Grailzee sold)",
       "url": "https://grailzee.com/products/no-reserve-tudor-black-bay-79830rb-51"
+    },
+    {
+      "date": "2026-11-30",
+      "price": 3100,
+      "source": "Grailzee sold",
+      "title": "Tudor 79830RB 2023, aftermarket bracelet (Grailzee sold)",
+      "url": "https://grailzee.com/products/tudor-black-bay-79830rb-371"
     }
   ],
   "25407N": [
@@ -2228,6 +2235,24 @@
       "source": "eBay sold (auction)",
       "title": "Omega Constellation 168.004 - pie-pan jumbo dial, 2 bids",
       "url": "https://www.ebay.com/itm/398378493829"
+    }
+  ],
+  "2225.80.00": [
+    {
+      "date": "2026-11-30",
+      "price": 2350,
+      "source": "Grailzee sold",
+      "title": "Omega Seamaster 300M 2225.80.00 2013, no reserve (Grailzee sold)",
+      "url": "https://grailzee.com/products/no-reserve-omega-seamaster-diver-300m-2225-80-9"
+    }
+  ],
+  "326.30.40.50.01.002": [
+    {
+      "date": "2026-11-29",
+      "price": 3750,
+      "source": "Grailzee sold",
+      "title": "Omega Speedmaster Racing 2024 (Grailzee sold, 11/29)",
+      "url": "https://grailzee.com/products/omega-speedmaster-326-30-40-50-01-84"
     }
   ]
 }

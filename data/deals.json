@@ -2213,5 +2213,142 @@
       "Over cap"
     ],
     "image_url": ""
+  },
+  {
+    "brand": "Omega",
+    "model": "Seamaster De Ville Date cal 562 (eBay, project)",
+    "ref": "166.020",
+    "compRef": "166.020",
+    "ask": 311.46,
+    "buy": 600,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/407393921279",
+    "found": "2026-11-30",
+    "kind": "pass",
+    "tier": "core",
+    "why": "$311.46 BIN shipped, under the $600 cap, but the listing describes a project: running -94 s/day, unserviced, dial with hairline cracks and spotting, caseback won't open, only 2 photos. Seller thepartspreserve 99.8% / 4,708.",
+    "redFlags": [
+      "Listing says bezel and lugs missing",
+      "Cracked/spotted dial",
+      "Caseback does not open",
+      "Steel vs 14k GF conflict in listing",
+      "Only 2 low-res photos"
+    ],
+    "image_url": "https://i.ebayimg.com/images/g/MTEAAeSwJRFrCf3m/s-l1600.webp"
+  },
+  {
+    "brand": "Seiko",
+    "model": "SKX007 black (eBay auction, PH seller)",
+    "ref": "SKX007",
+    "ask": 174,
+    "buy": 220,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/227630748030",
+    "found": "2026-11-30",
+    "kind": "auction",
+    "tier": "core",
+    "why": "Auction at $174 incl. shipping, ends Nov 30 ~12:24 PM CT; same Philippines seller (99.4% / 3,188) as earlier modded SKX lots. Lowest SKX007 comp (BCV) $186.49.",
+    "redFlags": [
+      "Mod risk (seller sells custom SKX builds)",
+      "Price will rise before close"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Omega",
+    "model": "Constellation 168.004 steel (eBay)",
+    "ref": "168.004",
+    "ask": 1250,
+    "buy": 2995,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/147703231443",
+    "found": "2026-11-30",
+    "kind": "pass",
+    "tier": "stretch",
+    "why": "$1,250 BIN, but 168.004 sold comps on the desk have a $1,375.50 median (min $555), so no room for the $300 minimum after fees.",
+    "redFlags": [
+      "Margin too thin vs comps"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Tudor",
+    "model": "Prince Oysterdate 74000 (eBay auction)",
+    "ref": "74000",
+    "ask": 499.99,
+    "buy": 850,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/336919349680",
+    "found": "2026-11-30",
+    "kind": "pass",
+    "tier": "offlist",
+    "why": "Auction at $499.99, ends Dec 4. Seller has 88.9% feedback on 7 ratings.",
+    "redFlags": [
+      "Weak seller history (88.9%, 7 fb)",
+      "Ends Dec 4, not within 24h"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Citizen",
+    "model": "Promaster Fugu NY0040-09E (r/watchexchange)",
+    "ref": "NY0040",
+    "ask": 165,
+    "buy": 160,
+    "sell": null,
+    "source": "Reddit r/watchexchange",
+    "url": "https://www.reddit.com/r/Watchexchange/comments/1y8qc1m/wts_reduced_citizen_ny004009e_promaster/",
+    "found": "2026-11-30",
+    "kind": "pass",
+    "tier": "core",
+    "why": "$165 shipped with box and warranty card, $5 over the $160 cap.",
+    "redFlags": [
+      "Over cap",
+      "Crystal scratch"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay 58 blue 79030B (r/watchexchange)",
+    "ref": "79030B",
+    "ask": 2699,
+    "buy": 2650,
+    "sell": null,
+    "source": "Reddit r/watchexchange",
+    "url": "https://www.reddit.com/r/Watchexchange/comments/1y8r7zy/",
+    "found": "2026-11-30",
+    "kind": "pass",
+    "tier": "stretch",
+    "why": "$2,699 for the blue 79030B; the $2,650 cap is for the 79030N.",
+    "redFlags": [
+      "Over cap",
+      "Box/papers not confirmed"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay 41 79540 (Facebook Marketplace, Murfreesboro)",
+    "ref": "79540",
+    "ask": 2600,
+    "buy": 2250,
+    "sell": null,
+    "source": "Facebook Marketplace",
+    "url": "https://www.facebook.com/marketplace/item/1131241243115869/",
+    "found": "2026-11-30",
+    "kind": "pass",
+    "tier": "stretch",
+    "why": "$2,600 firm local, with papers and appraisal; eBay has a BB41 79540 at $1,900 BIN, so no margin.",
+    "redFlags": [
+      "Price firm",
+      "No sold comps on desk",
+      "Seller has 6 reviews"
+    ],
+    "image_url": ""
   }
 ]
