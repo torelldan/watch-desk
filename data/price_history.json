@@ -296,7 +296,7 @@
         "date": "2026-11-30",
         "low": 74.99,
         "currency": "USD",
-        "n": 14,
+        "n": 10,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/307302078342?_skw=Seiko+SKX007&hash=item478ca19786:g:N4sAAeSwuY5rB4t4"
@@ -2033,7 +2033,7 @@
       },
       {
         "date": "2026-11-30",
-        "low": 269.99,
+        "low": 279.99,
         "currency": "USD",
         "n": 4,
         "basis": "price+shipping",
@@ -2893,7 +2893,7 @@
         "date": "2026-11-30",
         "low": 1340.0,
         "currency": "USD",
-        "n": 16,
+        "n": 15,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/206688274712?_skw=Omega+168.004&hash=item301f94c918:g:Ha8AAeSwSI1qvtNS"
@@ -3490,7 +3490,7 @@
         "date": "2026-11-30",
         "low": 113.99,
         "currency": "USD",
-        "n": 54,
+        "n": 55,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/336915129229?_skw=Omega+Seamaster+De+Ville&hash=item4e71b4e38d:g:IKgAAeSwHSNrBg43"
@@ -6556,7 +6556,7 @@
     "points": [
       {
         "date": "2026-11-30",
-        "low": 1550.0,
+        "low": 1575.0,
         "currency": "USD",
         "n": 1,
         "basis": "price+shipping",
@@ -6588,7 +6588,7 @@
     "points": [
       {
         "date": "2026-11-30",
-        "low": 315.0,
+        "low": 1015.0,
         "currency": "USD",
         "n": 1,
         "basis": "item price only; shipping was not in the response",
