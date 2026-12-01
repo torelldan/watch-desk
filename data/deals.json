@@ -2350,5 +2350,158 @@
       "Seller has 6 reviews"
     ],
     "image_url": ""
+  },
+  {
+    "brand": "Omega",
+    "model": "Seamaster 300M 2254.50 Peter Blake (eBay auction)",
+    "ref": "2254.50",
+    "ask": 1575,
+    "buy": 2700,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/237216252655",
+    "found": "2026-12-01",
+    "kind": "auction",
+    "tier": "stretch",
+    "why": "Auction at $1,575 (free shipping), ends Dec 6 ~4:37 PM CT, Mission Viejo seller. 2254.50 comps on desk median ~$4,100 (min $3,600). Watch the close; not within 24h.",
+    "redFlags": [
+      "Ends Dec 6, price will rise",
+      "Box/papers and seller history not yet checked"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "IWC",
+    "model": "Portugieser Chronograph IW371605 (eBay auction)",
+    "ref": "IW371605",
+    "ask": 1015,
+    "buy": 3750,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/860188251193",
+    "found": "2026-12-01",
+    "kind": "auction",
+    "tier": "stretch",
+    "why": "premium. Auction at $1,015, ends Dec 6 ~6:29 PM CT, Phoenix seller. No sold comps on desk for this ref yet, so no BCV.",
+    "redFlags": [
+      "Needs 3+ sold comps and BCV",
+      "Heavily faked model - authenticate",
+      "Ends Dec 6, price will rise"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Seiko",
+    "model": "SKX007 black (eBay auction, Round Rock TX)",
+    "ref": "SKX007",
+    "ask": 193.5,
+    "buy": 220,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/287768235533",
+    "found": "2026-12-01",
+    "kind": "auction",
+    "tier": "core",
+    "why": "Auction at $193.50 incl. free shipping, ends Dec 6 ~4:14 PM CT. Already above the $186.49 SKX007 BCV.",
+    "redFlags": [
+      "Above BCV",
+      "Ends Dec 6"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Panerai",
+    "model": "Luminor Marina PAM00104 (eBay, JP dealer)",
+    "ref": "PAM00104",
+    "ask": 2917.2,
+    "buy": 2847,
+    "sell": null,
+    "source": "eBay",
+    "url": "https://www.ebay.com/itm/267737095980",
+    "found": "2026-12-01",
+    "kind": "pass",
+    "tier": "stretch",
+    "why": "premium. $2,917.20 shipped from Japan vs PAM00104 sold median $3,350 (cap ~$2,847); profit after 10% fees ~$98, below $300.",
+    "redFlags": [
+      "Over comp-based cap",
+      "Panerai often faked - authenticate"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Omega",
+    "model": "Seamaster 166.0209 c.1979, serviced (r/watchexchange)",
+    "ref": "166.0209",
+    "ask": 650,
+    "buy": 600,
+    "sell": null,
+    "source": "Reddit r/watchexchange",
+    "url": "https://www.reddit.com/r/Watchexchange/comments/1ya2ige/wts_omega_seamaster_1660209_circa_1979_serviced/",
+    "found": "2026-12-01",
+    "kind": "pass",
+    "tier": "core",
+    "why": "$650 shipped, $50 over the $600 vintage Omega cap, and 1979 rather than 1960s.",
+    "redFlags": [
+      "Over cap",
+      "Not 1960s"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Tudor",
+    "model": "Black Bay 41 79230N (r/watchexchange)",
+    "ref": "79230N",
+    "ask": 2999,
+    "buy": 2250,
+    "sell": null,
+    "source": "Reddit r/watchexchange",
+    "url": "https://www.reddit.com/r/Watchexchange/comments/1ya1zuy/wts_tudor_black_bay_41_79230n_2999/",
+    "found": "2026-12-01",
+    "kind": "pass",
+    "tier": "stretch",
+    "why": "$2,999 vs $2,250 cap; Grailzee sold a 79230N for $2,450 on 11/29.",
+    "redFlags": [
+      "Over cap"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Tissot",
+    "model": "PRX Powermatic 80 35mm black (Chrono24)",
+    "ref": "PRX",
+    "ask": 385,
+    "buy": 400,
+    "sell": null,
+    "source": "Chrono24",
+    "url": "https://www.chrono24.com/search/index.htm?dosearch=true&query=PRX+Powermatic+80&sortorder=1&countryIds=US",
+    "found": "2026-12-01",
+    "kind": "pass",
+    "tier": "core",
+    "why": "Lowest US ask $385 + shipping (listing id50145057), full set, private seller; 35mm (less liquid than 40mm) and likely over $400 once shipped.",
+    "redFlags": [
+      "35mm size",
+      "Shipping not shown, likely over cap"
+    ],
+    "image_url": ""
+  },
+  {
+    "brand": "Omega",
+    "model": "Seamaster De Ville automatic w/ CoA (ShopGoodwill)",
+    "ref": "166.020",
+    "compRef": "166.020",
+    "ask": 601,
+    "buy": 600,
+    "sell": null,
+    "source": "ShopGoodwill",
+    "url": "https://shopgoodwill.com/item/285847776",
+    "found": "2026-12-01",
+    "kind": "pass",
+    "tier": "core",
+    "why": "Current bid $601 (14 bids), ends ~Dec 6; already over the $600 cap before buyer fees/shipping.",
+    "redFlags": [
+      "Over cap",
+      "Ref not confirmed"
+    ],
+    "image_url": ""
   }
 ]
