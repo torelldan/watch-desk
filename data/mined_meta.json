@@ -1,16 +1,16 @@
 {
-  "last_mined": "Dec 2, 2026 5:01 AM CT",
-  "last_mined_iso": "2026-12-02T05:01:35-06:00",
+  "last_mined": "Dec 3, 2026 9:11 AM CT",
+  "last_mined_iso": "2026-12-03T09:11:27-06:00",
   "counts": {
     "models": 46,
     "models_ok": 46,
-    "listings": 121,
-    "ebay": 121,
+    "listings": 128,
+    "ebay": 128,
     "chrono24": 0,
     "errors": 1
   },
   "filtered": {
-    "part": 61,
+    "part": 62,
     "not_working": 7,
     "excluded": 1,
     "below_cap": 14,
