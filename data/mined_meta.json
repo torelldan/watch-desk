@@ -1,6 +1,6 @@
 {
-  "last_mined": "Dec 8, 2026 5:40 PM CT",
-  "last_mined_iso": "2026-12-08T17:40:14-06:00",
+  "last_mined": "Dec 9, 2026 9:25 PM CT",
+  "last_mined_iso": "2026-12-09T21:25:54-06:00",
   "counts": {
     "models": 46,
     "models_ok": 46,
@@ -10,8 +10,8 @@
     "errors": 1
   },
   "filtered": {
-    "part": 55,
-    "not_working": 6,
+    "part": 60,
+    "not_working": 8,
     "excluded": 1,
     "below_cap": 15,
     "below_median": 0
