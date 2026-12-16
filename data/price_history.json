@@ -411,12 +411,12 @@
       },
       {
         "date": "2026-12-16",
-        "low": 65.0,
+        "low": 60.99,
         "currency": "USD",
-        "n": 11,
+        "n": 14,
         "basis": "price+shipping",
         "source": "eBay",
-        "url": "https://www.ebay.com/itm/801047075814?_skw=Seiko+SKX007&hash=itemba82205be6:g:4Q0AAeSwt6BrIcFl"
+        "url": "https://www.ebay.com/itm/801050291971?_skw=Seiko+SKX007&hash=itemba82516f03:g:XNUAAeSwTsFrDHwo"
       }
     ]
   },
@@ -3406,7 +3406,7 @@
         "date": "2026-12-16",
         "low": 1340.0,
         "currency": "USD",
-        "n": 13,
+        "n": 15,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/206688274712?_skw=Omega+168.004&hash=item301f94c918:g:Ha8AAeSwSI1qvtNS"
@@ -3744,7 +3744,7 @@
       },
       {
         "date": "2026-12-16",
-        "low": 2719.69,
+        "low": 2823.0,
         "currency": "USD",
         "n": 1,
         "basis": "item price only; shipping was not in the response",
@@ -4183,7 +4183,7 @@
         "date": "2026-12-16",
         "low": 150.49,
         "currency": "USD",
-        "n": 54,
+        "n": 52,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/257889241940?_skw=Omega+Seamaster+De+Ville&hash=item3c0b658b54:g:OlMAAeSws1BrFtn8"
@@ -5131,7 +5131,7 @@
         "date": "2026-12-16",
         "low": 51.0,
         "currency": "USD",
-        "n": 3,
+        "n": 4,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/880204466371?_skw=Tudor+79830RB&hash=itemccf04648c3:g:eMEAAeSwBq9rH4N1"
@@ -6304,7 +6304,7 @@
         "date": "2026-12-16",
         "low": 530.0,
         "currency": "USD",
-        "n": 2,
+        "n": 1,
         "basis": "item price only; shipping was not in the response",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/860225395268?_skw=Seiko+SARB017&hash=itemc8496dda44:g:PTcAAeSwEGFrHFyC"
@@ -6577,7 +6577,7 @@
       },
       {
         "date": "2026-12-16",
-        "low": 1842.99,
+        "low": 2265.21,
         "currency": "USD",
         "n": 1,
         "basis": "price+shipping",
@@ -7065,15 +7065,6 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/128218940526?_skw=Tudor+79230N&hash=item1dda71c46e:g:PCsAAeSwz4FrCKvI"
-      },
-      {
-        "date": "2026-12-16",
-        "low": 710.22,
-        "currency": "USD",
-        "n": 1,
-        "basis": "item price only; shipping was not in the response",
-        "source": "eBay",
-        "url": "https://www.ebay.com/itm/168929570956?_skw=Tudor+79230N&hash=item2754fcb08c:g:5kMAAeSwHAJqpPrd"
       }
     ]
   },
@@ -7323,12 +7314,12 @@
       },
       {
         "date": "2026-12-16",
-        "low": 2759.4,
+        "low": 2699.4,
         "currency": "USD",
-        "n": 7,
+        "n": 8,
         "basis": "price+shipping",
         "source": "eBay",
-        "url": "https://www.ebay.com/itm/227653546755?_skw=Panerai+PAM00104&hash=item3501357303:g:swEAAeSwZeNrGNjy"
+        "url": "https://www.ebay.com/itm/237251511654?_skw=Panerai+PAM00104&hash=item373d4ac566:g:wTAAAeSweb9rIjDl"
       }
     ]
   },
@@ -7580,12 +7571,12 @@
       },
       {
         "date": "2026-12-16",
-        "low": 61.0,
+        "low": 51.0,
         "currency": "USD",
-        "n": 9,
+        "n": 1,
         "basis": "price+shipping",
         "source": "eBay",
-        "url": "https://www.ebay.com/itm/128251133935?_skw=Rolex+124060&hash=item1ddc5cffef:g:KbwAAeSwuhJrIcOO"
+        "url": "https://www.ebay.com/itm/880211029727?_skw=Rolex+124060&hash=itemccf0aa6edf:g:I6EAAeSwFnlrIkmd"
       }
     ]
   },
@@ -7710,15 +7701,6 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/128251133866?_skw=Rolex+114060&hash=item1ddc5cffaa:g:I9cAAeSwFPZq84fd"
-      },
-      {
-        "date": "2026-12-16",
-        "low": 61.0,
-        "currency": "USD",
-        "n": 1,
-        "basis": "price+shipping",
-        "source": "eBay",
-        "url": "https://www.ebay.com/itm/128251133866?_skw=Rolex+114060&hash=item1ddc5cffaa:g:N2wAAeSwIwxrIcN8"
       }
     ]
   },
@@ -7929,10 +7911,10 @@
         "date": "2026-12-16",
         "low": 51.0,
         "currency": "USD",
-        "n": 6,
+        "n": 2,
         "basis": "price+shipping",
         "source": "eBay",
-        "url": "https://www.ebay.com/itm/840219294992?_skw=Rolex+126300&hash=itemc3a0f8fd10:g:PGkAAeSweSFrH4N1"
+        "url": "https://www.ebay.com/itm/801048472314?_skw=Rolex+126300&hash=itemba8235aafa:g:gpsAAeSwjYtrIj8S"
       }
     ]
   },
@@ -8132,12 +8114,12 @@
       },
       {
         "date": "2026-12-16",
-        "low": 61.0,
+        "low": 51.0,
         "currency": "USD",
-        "n": 1,
+        "n": 3,
         "basis": "price+shipping",
         "source": "eBay",
-        "url": "https://www.ebay.com/itm/128251133988?_skw=Rolex+124270&hash=item1ddc5d0024:g:YS4AAeSwKBNrICo2"
+        "url": "https://www.ebay.com/itm/880211029724?_skw=Rolex+124270&hash=itemccf0aa6edc:g:otYAAeSw8NxrIkmb"
       }
     ]
   },
@@ -8483,15 +8465,6 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/128227654565?_skw=Rolex+126200&hash=item1ddaf6bba5:g:opwAAeSwNPZrDwQB"
-      },
-      {
-        "date": "2026-12-16",
-        "low": 61.0,
-        "currency": "USD",
-        "n": 1,
-        "basis": "price+shipping",
-        "source": "eBay",
-        "url": "https://www.ebay.com/itm/128253027792?_skw=Rolex+126200&hash=item1ddc79e5d0:g:C6QAAeSwxMNrIcN8"
       }
     ]
   },
@@ -8673,6 +8646,22 @@
         "basis": "item price only; shipping was not in the response",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/860188251193?_skw=IWC+IW371605&hash=itemc847371439:g:lAMAAeSw0GhrDI4k"
+      }
+    ]
+  },
+  "ro-15202st": {
+    "brand": "AUDEMARS PIGUET",
+    "model": "Royal Oak Jumbo 15202ST",
+    "ref": "15202ST",
+    "points": [
+      {
+        "date": "2026-12-16",
+        "low": 50136.0,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/147701671318?_skw=Audemars+Piguet+15202ST&hash=item2263b4a596:g:SYYAAeSwpsxrIkRP"
       }
     ]
   }
