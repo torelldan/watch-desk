@@ -1,22 +1,28 @@
 {
-  "last_mined": "Dec 17, 2026 11:59 AM CT",
-  "last_mined_iso": "2026-12-17T11:59:37-06:00",
+  "last_mined": "Dec 18, 2026 11:48 AM CT",
+  "last_mined_iso": "2026-12-18T11:48:15-06:00",
   "counts": {
     "models": 46,
     "models_ok": 46,
-    "listings": 126,
-    "ebay": 126,
+    "listings": 124,
+    "ebay": 124,
     "chrono24": 0,
-    "errors": 1
+    "errors": 2
   },
   "filtered": {
-    "part": 81,
+    "part": 69,
     "not_working": 8,
     "excluded": 1,
     "below_cap": 15,
     "below_median": 0
   },
   "errors": [
+    {
+      "model_id": "skx007",
+      "ref": "SKX007",
+      "source": "eBay",
+      "error": "_ssl.c:994: The handshake operation timed out"
+    },
     {
       "model_id": "skx007",
       "ref": "SKX007",
