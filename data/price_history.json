@@ -489,6 +489,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/820513979492?_skw=Seiko+SKX007&hash=itembf0a71bc64:g:APUAAeSwMCZrKudv"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 67.0,
+        "currency": "USD",
+        "n": 21,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/820513979492?_skw=Seiko+SKX007&hash=itembf0a71bc64:g:APUAAeSwMCZrKudv"
       }
     ]
   },
@@ -2417,6 +2426,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/226832424654?_skw=Tissot+PRX+Powermatic+80+green&hash=item34d0441ece:g:6qwAAOSwx0ZoLfk1"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 284.98,
+        "currency": "USD",
+        "n": 3,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/226832424654?_skw=Tissot+PRX+Powermatic+80+green&hash=item34d0441ece:g:6qwAAOSwx0ZoLfk1"
       }
     ]
   },
@@ -2743,6 +2761,15 @@
       {
         "date": "2026-12-24",
         "low": 103.47,
+        "currency": "USD",
+        "n": 1,
+        "basis": "item price only; shipping was not in the response",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/138018090395?_skw=Citizen+NY0040&hash=item202284ed9b:g:Lk0AAeSwAFFrJovi"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 103.76,
         "currency": "USD",
         "n": 1,
         "basis": "item price only; shipping was not in the response",
@@ -3241,6 +3268,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/920252729438?_skw=Omega+165.008&hash=itemd64356485e:g:Ls0AAeSwi5NqubEj"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 499.55,
+        "currency": "USD",
+        "n": 2,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/920252729438?_skw=Omega+165.008&hash=itemd64356485e:g:Ls0AAeSwi5NqubEj"
       }
     ]
   },
@@ -3728,6 +3764,15 @@
       },
       {
         "date": "2026-12-24",
+        "low": 1340.0,
+        "currency": "USD",
+        "n": 13,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/206688274712?_skw=Omega+168.004&hash=item301f94c918:g:Ha8AAeSwSI1qvtNS"
+      },
+      {
+        "date": "2026-12-25",
         "low": 1340.0,
         "currency": "USD",
         "n": 13,
@@ -4625,6 +4670,15 @@
         "low": 278.14,
         "currency": "USD",
         "n": 35,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/800776004883?_skw=Omega+Seamaster+De+Ville&hash=itemba71f82513:g:4sAAAeSw289rBpwq"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 277.93,
+        "currency": "USD",
+        "n": 34,
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/800776004883?_skw=Omega+Seamaster+De+Ville&hash=itemba71f82513:g:4sAAAeSw289rBpwq"
@@ -5648,6 +5702,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/801074430373?_skw=Tudor+79830RB&hash=itemba83c1c1a5:g:pzAAAeSwC01rK3Th"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 51.0,
+        "currency": "USD",
+        "n": 2,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/801074430373?_skw=Tudor+79830RB&hash=itemba83c1c1a5:g:pzAAAeSwC01rK3Th"
       }
     ]
   },
@@ -6136,6 +6199,15 @@
       {
         "date": "2026-12-24",
         "low": 1458.34,
+        "currency": "USD",
+        "n": 8,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/336938001020?_skw=Bell+%26+Ross+BR03-92&hash=item4e7311e27c:g:UxUAAeSwoplrG6wU"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 1393.24,
         "currency": "USD",
         "n": 8,
         "basis": "price+shipping",
@@ -6974,6 +7046,15 @@
         "basis": "item price only; shipping was not in the response",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/287808798360?_skw=Seiko+SARB017&hash=item4302bdbe98:g:PisAAeSwv1xrKATe"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 620.0,
+        "currency": "USD",
+        "n": 1,
+        "basis": "item price only; shipping was not in the response",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/287808798360?_skw=Seiko+SARB017&hash=item4302bdbe98:g:PisAAeSwv1xrKATe"
       }
     ]
   },
@@ -7197,6 +7278,15 @@
         "basis": "item price only; shipping was not in the response",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/801076186827?_skw=Hamilton+Khaki+Field+Mechanical+38&hash=itemba83dc8ecb:g:1SUAAeSwNbprLCM4"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 114.99,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/237267836352?_skw=Hamilton+Khaki+Field+Mechanical+38&hash=item373e43ddc0:g:n58AAeSw9aZrKu0B"
       }
     ]
   },
@@ -7884,6 +7974,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/128265118499?_skw=Tudor+79230N&hash=item1ddd326323:g:znsAAeSwqTxrKrSi"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 61.0,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/128265118499?_skw=Tudor+79230N&hash=item1ddd326323:g:znsAAeSwqTxrKrSi"
       }
     ]
   },
@@ -8205,6 +8304,15 @@
       },
       {
         "date": "2026-12-24",
+        "low": 2991.07,
+        "currency": "USD",
+        "n": 6,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/257879741760?_skw=Panerai+PAM00104&hash=item3c0ad49540:g:l7UAAeSw4yBrEUIr"
+      },
+      {
+        "date": "2026-12-25",
         "low": 2991.07,
         "currency": "USD",
         "n": 6,
@@ -8540,6 +8648,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/840243700430?_skw=Rolex+124060&hash=itemc3a26d62ce:g:uggAAeSwnY9rK3Tj"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 51.0,
+        "currency": "USD",
+        "n": 8,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/840243700430?_skw=Rolex+124060&hash=itemc3a26d62ce:g:uggAAeSwnY9rK3Tj"
       }
     ]
   },
@@ -8721,6 +8838,15 @@
       },
       {
         "date": "2026-12-24",
+        "low": 76.0,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/147740609409?_skw=Rolex+114060&hash=item226606cb81:g:KGEAAeSw0n5rKyEU"
+      },
+      {
+        "date": "2026-12-25",
         "low": 76.0,
         "currency": "USD",
         "n": 1,
@@ -9013,6 +9139,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/257914789601?_skw=Rolex+126300&hash=item3c0ceb5ee1:g:HKkAAeSwXolq3PYY"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 65.99,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/257914789601?_skw=Rolex+126300&hash=item3c0ceb5ee1:g:HKkAAeSwXolq3PYY"
       }
     ]
   },
@@ -9284,6 +9419,15 @@
       },
       {
         "date": "2026-12-24",
+        "low": 61.0,
+        "currency": "USD",
+        "n": 3,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/128263241055?_skw=Rolex+124270&hash=item1ddd15bd5f:g:kfIAAeSwOpprKWKI"
+      },
+      {
+        "date": "2026-12-25",
         "low": 61.0,
         "currency": "USD",
         "n": 3,
@@ -9594,6 +9738,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/920052468181?_skw=Cartier+WSSA0018&hash=itemd6376689d5:g:9ogAAeSwKsRq1Wf6"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 5264.99,
+        "currency": "USD",
+        "n": 2,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/920052468181?_skw=Cartier+WSSA0018&hash=itemd6376689d5:g:9ogAAeSwKsRq1Wf6"
       }
     ]
   },
@@ -9761,6 +9914,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/128265118626?_skw=Rolex+126200&hash=item1ddd3263a2:g:1VMAAeSwz19rKrSk"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 6150.0,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/237261615029?_skw=Rolex+126200&hash=item373de4efb5:g:HNwAAeSwFHdrJ5Eo"
       }
     ]
   },
@@ -10030,6 +10192,15 @@
         "basis": "price+shipping",
         "source": "eBay",
         "url": "https://www.ebay.com/itm/147701671318?_skw=Audemars+Piguet+15202ST&hash=item2263b4a596:g:SYYAAeSwpsxrIkRP"
+      },
+      {
+        "date": "2026-12-25",
+        "low": 50191.0,
+        "currency": "USD",
+        "n": 1,
+        "basis": "price+shipping",
+        "source": "eBay",
+        "url": "https://www.ebay.com/itm/147701671318?_skw=Audemars+Piguet+15202ST&hash=item2263b4a596:g:qKcAAeSwZjlrLrqM"
       }
     ]
   },
